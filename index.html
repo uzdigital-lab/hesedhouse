@@ -3,10 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HESED.HOUSE — тапочки и текстиль ручной работы</title>
-<meta name="description" content="Стёганые тапочки и текстиль для дома ручной работы. Каталог, цены и новинки — в нашем Telegram.">
-<meta name="theme-color" content="#F3EEE5">
-<link rel="preload" as="image" href="landing.webp" type="image/webp">
+<title>HESED.HOUSE — тапочки ручной работы в подарок на Новый год</title>
+<meta name="description" content="Тапочки ручной работы, 105+ расцветок с национальными узорами. 145 000 сум за пару. Выберите расцветку в нашем Telegram-канале.">
+<meta property="og:title" content="Тапочки ручной работы — тёплый подарок на Новый год">
+<meta property="og:description" content="105+ расцветок. 145 000 сум за пару. Выбор и заказ — в Telegram.">
+<meta property="og:image" content="https://uzdigital-lab.github.io/hesedhouse/ny-tartan.jpg">
+<meta name="theme-color" content="#7a1f2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel -->
 <script>
@@ -18,72 +23,233 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1015625544384062');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1015625544384062&ev=PageView&noscript=1"/></noscript>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1015625544384062&ev=PageView&noscript=1"></noscript>
 
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  html,body{background:#F3EEE5;min-height:100%}
-  body{display:flex;justify-content:center;align-items:center;min-height:100vh;min-height:100dvh}
-  .page{position:relative;width:100%;max-width:540px;line-height:0}
-  .page img{width:100%;height:auto;display:block}
-  /* Кликабельная зона поверх нарисованной кнопки (координаты в % от картинки) */
-  .cta{position:absolute;left:6.67%;width:86.67%;top:87.6%;height:9.4%;
-       border-radius:999px;-webkit-tap-highlight-color:rgba(122,31,51,.15)}
-  .cta:active{background:rgba(255,255,255,.08)}
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  :root{
+    --wine:#7a1f2b; --wine-d:#5e1520; --cream:#f7f1e8; --card:#fffaf3;
+    --ink:#2a1d1a; --muted:#6f625c; --line:#eadfd2; --gold:#c9a25e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;padding-bottom:84px}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:480px;margin:0 auto;padding:0 18px}
+
+  /* top */
+  .top{display:flex;justify-content:space-between;align-items:center;padding:12px 0 8px}
+  .logo{font-weight:800;letter-spacing:.18em;font-size:14px}
+  .handmade{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  /* hero */
+  .badge{display:inline-flex;align-items:center;gap:6px;background:var(--wine);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin:2px 0 10px}
+  .badge[hidden]{display:none}
+  h1{font-family:Lora,Georgia,serif;font-weight:600;font-size:28px;line-height:1.12;letter-spacing:-.01em}
+  h1 em{color:var(--wine);font-style:italic}
+  .lead{margin-top:8px;font-size:15px;color:var(--muted)}
+  .hero-photo{margin-top:14px;border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/3;max-height:38vh;width:100%;background:#e9dfd3}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+  .chip{position:absolute;left:10px;bottom:10px;background:rgba(255,250,243,.94);border-radius:12px;padding:6px 10px;font-size:12px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+  .chip b{display:block;font-size:15px;color:var(--wine);line-height:1.1}
+
+  /* cta */
+  .cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:16px;padding:18px 20px;border-radius:16px;background:var(--wine);color:#fff;text-decoration:none;font-weight:800;font-size:16px;white-space:nowrap;box-shadow:0 10px 24px rgba(122,31,43,.28);transition:transform .1s}
+  .cta:active{transform:scale(.98);background:var(--wine-d)}
+  .cta svg{flex:none}
+  .price-line{text-align:center;margin-top:10px;font-size:14px;color:var(--muted)}
+  .price-line b{color:var(--ink);font-size:16px}
+
+  /* trust */
+  .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+  .trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;font-size:12px;color:var(--muted);line-height:1.3}
+  .trust b{display:block;font-size:19px;color:var(--ink);margin-bottom:2px}
+
+  section{margin-top:36px}
+  h2{font-family:Lora,Georgia,serif;font-weight:600;font-size:24px;line-height:1.2}
+  .sub{color:var(--muted);font-size:14px;margin-top:4px}
+
+  /* gallery */
+  .gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -18px 0;padding:0 18px 6px;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .g{flex:0 0 72%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .g img{aspect-ratio:4/5;width:100%;object-fit:cover;background:#e9dfd3}
+  .g p{padding:10px 12px;font-size:14px;font-weight:600}
+  .g p span{display:block;font-weight:400;color:var(--muted);font-size:13px}
+  .g.more{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:var(--wine);color:#fff;text-decoration:none;border:none}
+  .g.more b{font-family:Lora,Georgia,serif;font-size:44px;line-height:1}
+  .g.more span{margin-top:8px;font-size:15px;font-weight:600}
+  .g.more i{font-style:normal;margin-top:14px;font-size:13px;opacity:.85}
+
+  /* reasons */
+  .reasons{margin-top:14px;display:grid;gap:10px}
+  .r{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+  .r .ic{flex:none;width:40px;height:40px;border-radius:12px;background:#f3e4e1;display:grid;place-items:center;font-size:20px}
+  .r b{display:block;font-size:15px}
+  .r span{font-size:14px;color:var(--muted)}
+
+  /* review */
+  .review{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .review q{display:block;font-family:Lora,Georgia,serif;font-style:italic;font-size:18px;line-height:1.35;quotes:"«" "»"}
+  .review small{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+
+  /* steps */
+  .steps{margin-top:14px;counter-reset:s;display:grid;gap:10px}
+  .s{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+  .s::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--wine);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+  .s p{padding-top:4px;font-size:15px}
+  .s p span{color:var(--muted);font-size:14px}
+
+  .final{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 18px;text-align:center}
+  .final h2{font-size:24px}
+  .final .sub{margin-top:6px}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 10px}
+
+  /* sticky */
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--cream) 70%,rgba(247,241,232,0));transform:translateY(110%);transition:transform .25s ease;z-index:10}
+  .sticky.on{transform:none}
+  .sticky .cta{margin:0 auto;max-width:452px;padding:15px 18px;font-size:16px}
 </style>
 </head>
 <body>
-  <main class="page">
-    <picture>
-      <source srcset="landing.webp" type="image/webp">
-      <img src="landing.jpg" width="2160" height="3840"
-           alt="HESED.HOUSE — стёганые тапочки и текстиль для дома ручной работы. Смотреть каталог в Telegram.">
-    </picture>
+<div class="wrap">
 
-    <a class="cta js-tg" href="https://t.me/+GHmti4UfgJhmYTZi" rel="noopener">
-      <span class="sr">Смотреть каталог в Telegram</span>
+  <header class="top">
+    <div class="logo">HESED.HOUSE</div>
+    <div class="handmade">ручная работа</div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <div class="badge" id="countdown" hidden>🎄 <span id="cdText"></span></div>
+    <h1>Тапочки ручной работы — <em>тёплый подарок</em> на Новый год</h1>
+    <p class="lead">Новогодняя коллекция: шотландка, олени, Санта и снежинки. Шьём сами, на нашем производстве в Узбекистане.</p>
+
+    <div class="hero-photo">
+      <img src="ny-tartan.jpg" alt="Новогодние тапочки HESED.HOUSE в красную шотландку" fetchpriority="high" width="900" height="1125">
+      <div class="chip"><b>Новогодняя</b>коллекция</div>
+    </div>
+
+    <a class="cta js-tg" id="heroCta" href="https://t.me/+GHmti4UfgJhmYTZi" data-placement="hero">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+      Выбрать расцветку в Telegram
     </a>
+    <p class="price-line"><b>145 000 сум</b> за пару · выбор и заказ в канале</p>
+
+    <div class="trust">
+      <div><b>2000+</b>клиентов уже с нашими вещами</div>
+      <div><b>105+</b>расцветок — ищите свою</div>
+      <div><b>своё</b>производство</div>
+    </div>
   </main>
 
+  <!-- GALLERY -->
+  <section>
+    <h2>Новогодняя коллекция</h2>
+    <p class="sub">Листайте → все размеры и наличие — в канале</p>
+    <div class="gallery">
+      <div class="g"><img loading="lazy" src="ny-tartan.jpg" width="900" height="1125" alt="Тапочки в красную шотландку"><p>Шотландка<span>145 000 сум</span></p></div>
+      <div class="g"><img loading="lazy" src="ny-deer.jpg" width="900" height="1125" alt="Красные тапочки с оленями"><p>Олени<span>145 000 сум</span></p></div>
+      <div class="g"><img loading="lazy" src="ny-santa.jpg" width="900" height="1125" alt="Красные тапочки с Сантой"><p>Санта<span>145 000 сум</span></p></div>
+      <div class="g"><img loading="lazy" src="ny-snow-red.jpg" width="900" height="1125" alt="Бархатные красные тапочки со снежинками"><p>Красные снежинки<span>145 000 сум</span></p></div>
+      <div class="g"><img loading="lazy" src="ny-snow-blue.jpg" width="900" height="1125" alt="Бархатные синие тапочки со снежинками"><p>Синие снежинки<span>145 000 сум</span></p></div>
+      <a class="g more js-tg" href="https://t.me/+GHmti4UfgJhmYTZi" data-placement="gallery"><b>100+</b><span>ещё расцветок в Telegram</span><i>Открыть канал →</i></a>
+    </div>
+    <p class="sub" style="margin-top:10px">В канале также чайные комплекты, чехлы и шоперы — тоже хорошо дарить.</p>
+  </section>
+
+  <!-- WHY GIFT -->
+  <section>
+    <h2>Почему это хороший подарок</h2>
+    <div class="reasons">
+      <div class="r"><div class="ic">🏠</div><div><b>Носят каждый день</b><span>Не пылится на полке — в них встречают праздники и пьют утренний чай.</span></div></div>
+      <div class="r"><div class="ic">🎨</div><div><b>Под каждого в семье</b><span>Новогодние принты и 105+ расцветок — подберёте маме, папе и себе.</span></div></div>
+      <div class="r"><div class="ic">🧵</div><div><b>Сшито руками</b><span>Своё производство в Узбекистане — не масс-маркет.</span></div></div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section>
+    <h2>Что пишут клиенты</h2>
+    <div class="review">
+      <q>Светлана, спасибо за чехол, всё подошло!!! Качество 👍</q>
+      <small>Отзыв клиентки · чехол для гладильной доски</small>
+    </div>
+    <p class="sub" style="margin-top:10px">Больше живых отзывов — в нашем канале.</p>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section>
+    <h2>Как заказать</h2>
+    <div class="steps">
+      <div class="s"><p>Откройте наш Telegram-канал<br><span>Все расцветки с фото и наличием</span></p></div>
+      <div class="s"><p>Выберите расцветку<br><span>Сохраните фото понравившейся пары</span></p></div>
+      <div class="s"><p>Напишите администратору<br><span>Расцветку и размер — остальное подскажем</span></p></div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <div class="final">
+    <h2>Выберите подарок, пока есть время</h2>
+    <p class="sub" id="finalSub">Все 105+ расцветок — в одном канале.</p>
+    <a class="cta js-tg" href="https://t.me/+GHmti4UfgJhmYTZi" data-placement="final">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+      Выбрать расцветку в Telegram
+    </a>
+    <p class="price-line"><b>145 000 сум</b> за пару</p>
+  </div>
+
+  <footer>hesed.house · текстиль ручной работы для дома</footer>
+</div>
+
+<div class="sticky" id="sticky">
+  <a class="cta js-tg" href="https://t.me/+GHmti4UfgJhmYTZi" data-placement="sticky">Выбрать расцветку · 145 000 сум</a>
+</div>
+
 <script>
-  // Lead отправляется ОДИН раз на посетителя:
-  //  - флаг в памяти страницы защищает от двойного тапа и возврата кнопкой «назад»;
-  //  - флаг в localStorage (+ cookie как запасной вариант) — от повторного захода
-  //    и перезагрузки страницы в течение 30 дней.
-  // Повторные нажатия просто открывают канал, без события в пиксель.
-  (function () {
-    var KEY = 'hesed_lead_sent';
-    var TTL = 30 * 24 * 60 * 60 * 1000; // 30 дней
-    var sentInPage = false;
+// Счётчик до Нового года (время Ташкента, UTC+5). После 1 января бейдж скрывается сам.
+(function () {
+  var now = new Date();
+  var tashkentNow = new Date(now.getTime() + (now.getTimezoneOffset() + 300) * 60000);
+  var ny = new Date(tashkentNow.getFullYear() + 1, 0, 1);
+  if (tashkentNow.getMonth() !== 11) return; // показываем только в декабре
+  var days = Math.ceil((ny - tashkentNow) / 86400000);
+  function word(n){var a=n%10,b=n%100;if(a===1&&b!==11)return'день';if(a>=2&&a<=4&&(b<10||b>=20))return'дня';return'дней'}
+  document.getElementById('cdText').textContent = days <= 1 ? 'Новый год уже завтра' : 'До Нового года ' + days + ' ' + word(days);
+  document.getElementById('countdown').hidden = false;
+})();
 
-    function alreadySent() {
-      if (sentInPage) return true;
-      try {
-        var t = parseInt(localStorage.getItem(KEY), 10);
-        if (t && Date.now() - t < TTL) return true;
-      } catch (e) {}
-      return document.cookie.indexOf(KEY + '=1') !== -1;
-    }
-    function markSent() {
-      sentInPage = true;
-      try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
-      try { document.cookie = KEY + '=1; max-age=' + (TTL / 1000) + '; path=/; SameSite=Lax'; } catch (e) {}
-    }
+// Липкая кнопка: появляется, когда главная кнопка ушла с экрана.
+(function () {
+  var hero = document.getElementById('heroCta'), st = document.getElementById('sticky');
+  if (!('IntersectionObserver' in window)) { st.classList.add('on'); return; }
+  new IntersectionObserver(function (e) { st.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0); }).observe(hero);
+})();
 
-    document.querySelectorAll('.js-tg').forEach(function (btn) {
-      btn.addEventListener('click', function (e) {
-        var url = btn.href;
-        if (!window.fbq || alreadySent()) return; // обычный переход, без Lead
-        e.preventDefault();
-        markSent(); // ставим флаг ДО отправки — второй быстрый тап уже не пройдёт
-        var id = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
-        fbq('track', 'Lead', { content_name: 'telegram_click' }, { eventID: id });
-        setTimeout(function () { window.location.href = url; }, 300);
-      });
+// Lead — один раз на посетителя (30 дней), с eventID для дедупликации.
+(function () {
+  var KEY = 'hesed_lead_sent', TTL = 30 * 24 * 60 * 60 * 1000, sentInPage = false;
+  function alreadySent() {
+    if (sentInPage) return true;
+    try { var t = parseInt(localStorage.getItem(KEY), 10); if (t && Date.now() - t < TTL) return true; } catch (e) {}
+    return document.cookie.indexOf(KEY + '=1') !== -1;
+  }
+  function markSent() {
+    sentInPage = true;
+    try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+    try { document.cookie = KEY + '=1; max-age=' + (TTL / 1000) + '; path=/; SameSite=Lax'; } catch (e) {}
+  }
+  document.querySelectorAll('.js-tg').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      var url = btn.href;
+      if (!window.fbq || alreadySent()) return;
+      e.preventDefault();
+      markSent();
+      var id = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+      fbq('track', 'Lead', { content_name: 'telegram_click', placement: btn.dataset.placement }, { eventID: id });
+      setTimeout(function () { window.location.href = url; }, 300);
     });
-  })();
+  });
+})();
 </script>
 </body>
 </html>
