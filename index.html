@@ -47,8 +47,8 @@ fbq('track', 'PageView');
   h1{font-family:Lora,Georgia,serif;font-weight:600;font-size:28px;line-height:1.12;letter-spacing:-.01em}
   h1 em{color:var(--wine);font-style:italic}
   .lead{margin-top:8px;font-size:15px;color:var(--muted)}
-  .hero-photo{margin-top:14px;border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/3;max-height:38vh;width:100%;background:#e9dfd3}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+  .hero-photo{margin-top:14px;border-radius:20px;overflow:hidden;position:relative;aspect-ratio:7/8;width:100%;background:#e9dfd3}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
   .chip{position:absolute;left:10px;bottom:10px;background:rgba(255,250,243,.94);border-radius:12px;padding:6px 10px;font-size:12px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.12)}
   .chip b{display:block;font-size:15px;color:var(--wine);line-height:1.1}
 
@@ -222,7 +222,7 @@ fbq('track', 'PageView');
 (function () {
   var hero = document.getElementById('heroCta'), st = document.getElementById('sticky');
   if (!('IntersectionObserver' in window)) { st.classList.add('on'); return; }
-  new IntersectionObserver(function (e) { st.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0); }).observe(hero);
+  new IntersectionObserver(function (e) { st.classList.toggle('on', !e[0].isIntersecting); }).observe(hero);
 })();
 
 // Lead — один раз на посетителя (30 дней), с eventID для дедупликации.
